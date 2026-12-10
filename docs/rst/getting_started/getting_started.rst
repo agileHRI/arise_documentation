@@ -3,66 +3,63 @@
 Getting Started
 ===============
 
-See the ARISE middleware working
---------------------------------
+New to ARISE? This page shows how the documentation is organised and suggests a path for your first visit.
+
+How the documentation is organised
+----------------------------------
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 55 25
+
+   * - Section
+     - What you find
+     - Start with
+   * - :ref:`ARISE Framework <project>`
+     - What the framework is: the layered overview, each component (Vulcanexus, FIWARE components, ROS4HRI, SSH Framework) and the catalogue of open modules.
+     - :ref:`project`
+   * - :ref:`Tutorials <tutorials>`
+     - Step-by-step learning: see the middleware working, build HRI applications, and make your ROS 2 application FIWARE-ready.
+     - :ref:`tutorials_see_arise`
+   * - :ref:`How-to Guides <how-to-guides>`
+     - Guides for specific goals: run the ARISE PoC with coraine, set up the context broker, HRI and LLM-driven robots, a five-minute demo.
+     - :ref:`reviewer_demo`
+   * - :ref:`AgileHRI Community <agile_hri>`
+     - The community around the framework, its building blocks, and how to join.
+     - :ref:`agile_hri`
+   * - :ref:`Contribute <contribute>`
+     - How to contribute a module or improve this documentation.
+     - :ref:`arise_ready`
+   * - :ref:`Reference <reference>`
+     - Glossary, tested versions and release notes.
+     - :ref:`glossary`
+
+Suggested paths
+---------------
 
 .. grid:: 1 1 2 2
    :gutter: 3
 
-   .. grid-item-card:: Run the ARISE PoC
-      :link: arise_poc_coraine
-      :link-type: ref
+   .. grid-item-card:: I am new to ARISE
 
-      Three ROS 2 turtles become NGSI-LD entities in coraine, with live dashboards in Grafana and alarms in c³.
+      #. :ref:`project`
+      #. :ref:`reviewer_demo`
+      #. :ref:`module_catalogue`
 
-Build HRI applications with ROS4HRI and Vulcanexus HRI
-------------------------------------------------------
+   .. grid-item-card:: I have a ROS 2 robot
 
-Vulcanexus HRI builds on the ROS4HRI messages and extends them with DDS keys, so ROS4HRI concepts and applications carry over.
-Start with ROS4HRI; use Vulcanexus HRI when there are many people or the network is constrained.
+      #. :ref:`tutorials_fiware_ready`
+      #. :ref:`ros2_fiware_basic_app`
+      #. :ref:`coraine_how_to`
 
-.. grid:: 1 1 2 2
-   :gutter: 3
+   .. grid-item-card:: I build human-aware applications
 
-   .. grid-item-card:: ROS4HRI
+      #. :ref:`tutorials_build_hri`
+      #. :ref:`ROS4HRI <ros4hri>`
+      #. :ref:`ssh_framework`
 
-      REP-155 messages, perception packages and the skill-based application model, by PAL Robotics.
+   .. grid-item-card:: I want to share a module
 
-      :ref:`Overview <ros4hri>` · `Tutorials <https://ros4hri.github.io/tutorials.html>`__
-
-   .. grid-item-card:: Vulcanexus HRI
-
-      Face, body, emotion and speech modules on DDS keyed topics, by eProsima.
-
-      :ref:`Overview <vulcanexus_hri>` · `Tutorials <https://docs.vulcanexus.org/en/latest/rst/tutorials/hri/hri_tutorials.html>`__
-
-   .. grid-item-card:: VulcanAI
-
-      Control ROS 2 robots with natural-language commands through LLM-based agents, by eProsima (beta).
-
-      `Tutorials <https://docs.vulcanexus.org/en/latest/rst/tutorials/vulcanai/vulcanai_tutorials.html>`__
-
-   .. grid-item-card:: From zero to an LLM-driven robot
-      :link: https://ros4hri.github.io/tutorials/interactive-social-robots/zero-to-llm.html
-
-      An end-to-end, hands-on ROS4HRI tutorial by PAL Robotics.
-
-Make your ROS 2 application FIWARE-ready with the ARISE mapping tool
---------------------------------------------------------------------
-
-Expose the topics, services and actions of your robot as NGSI-LD entities: generate the mapping with the tool, or write it by hand to see how it works.
-
-.. grid:: 1 1 2 2
-   :gutter: 3
-
-   .. grid-item-card:: Generate the mapping with the DDS NGSI-LD Mapper
-      :link: dds_ngsild_mapper_tutorial
-      :link-type: ref
-
-      Build the DDS bridge mapping and the NGSI-LD ``@context`` from what your robot publishes, and align it with Smart Data Models. By Engineering.
-
-   .. grid-item-card:: Connect my ROS 2 robot
-      :link: ros2_fiware_basic_app
-      :link-type: ref
-
-      Publish a ROS 2 topic and read it as an NGSI-LD entity. Then continue with services and actions in the :doc:`tutorials <../tutorials/tutorials>`.
+      #. :ref:`arise_ready`
+      #. :ref:`module_catalogue`
+      #. :ref:`agile_hri`

@@ -23,7 +23,7 @@ The framework is validated in four **Testing and Experimentation Facilities (TEF
       :link: getting_started
       :link-type: ref
 
-      Run the ARISE PoC, connect your ROS 2 robot, or build HRI applications.
+      How the documentation is organised, and a suggested path for your first visit.
 
    .. grid-item-card:: :octicon:`stack` Framework at a glance
       :link: project
