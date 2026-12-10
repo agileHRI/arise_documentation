@@ -69,7 +69,7 @@ Components
    * - ROS4HRI
      - Standard representation of humans (REP-155), skills and tools
      - PAL Robotics
-     - see repos
+     - Apache-2.0 (core packages)
      - :doc:`ros4hri`
    * - coraine
      - NGSI-LD context broker with built-in DDS bridge and history
@@ -92,10 +92,12 @@ Components
      - open access
      - :ref:`ssh_framework`
 
+All components are listed with their repositories in the :ref:`module_catalogue`.
+
 From framework to impact
 ------------------------
 
-- **TEFs.** Each TEF owns two industrial challenges and decomposes them into *missions → tasks → skills*. The skills are implemented as open modules on this framework.
+- **TEFs.** Each TEF owns two industrial challenges and decomposes them into *missions → tasks → skills*. The skills are implemented as open modules on this framework (see the :ref:`module_catalogue`).
 - **Experiments.** The open-call experiments start from the framework instead of from scratch. In Open Call 1, all 13 experiments built on ROS 2 and DDS, 11 shared data through NGSI-LD and 11 used the ROS4HRI interfaces.
 - **Ecosystem.** Validated modules go into the Agile HRI Starter Kit and the AgileHRI Commons; requirements from the experiments go back to the standards (ETSI NGSI-LD, OMG DDS, ROS REPs).
 
@@ -110,3 +112,4 @@ In this section
    fiware_components
    ros4hri
    ssh_framework
+   modules

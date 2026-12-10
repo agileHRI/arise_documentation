@@ -20,3 +20,6 @@ body:not([data-theme="dark"]) .arise-funding .only-dark { display: none; }
 .arise-stack .c-purple { background: #502878; } .arise-stack .c-orange { background: #e28228; } .arise-stack .c-slate { background: #5d6770; }
 body[data-theme="dark"] .arise-stack .bx, body[data-theme="dark"] .arise-stack .side { background: #1f2a2a; color: #e6e6e6; border-color: #2e3d3d; }
 body[data-theme="dark"] .arise-stack .bx b { color: #7cc8c3; }
+
+/* long repository names in tables */
+table.docutils td a { overflow-wrap: anywhere; }
