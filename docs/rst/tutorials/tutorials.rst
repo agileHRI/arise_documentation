@@ -1,19 +1,36 @@
+.. _tutorials:
+
 Tutorials
 =========
 
-The tutorials in this section are carefully crafted to provide final users with a structured and practical approach to mastering the ARISE framework for industrial robotics applications.
-Each tutorial offers step-by-step instructions, guiding you through various features and functionalities of the framework to help you achieve specific objectives.
-These tutorials are designed to build your expertise incrementally, starting with foundational concepts and progressing to more advanced topics.
+Step-by-step tutorials, grouped by what you want to achieve.
 
-For first-time users, it is highly recommended to follow the tutorials in sequence, as each one builds upon the knowledge and skills developed in the previous lessons.
-While these tutorials aim to provide hands-on experience, they are not intended to replace comprehensive documentation but rather to complement it by offering focused, task-oriented guidance.
-By following these tutorials, you will gain practical insights and a deeper understanding of how to effectively utilize the ARISE framework in real-world scenarios.
+.. grid:: 1 1 3 3
+   :gutter: 3
+
+   .. grid-item-card:: See the ARISE middleware working
+      :link: tutorials_see_arise
+      :link-type: ref
+
+      Run the ARISE PoC: robots, coraine, dashboards and alarms.
+
+   .. grid-item-card:: Build HRI applications
+      :link: tutorials_build_hri
+      :link-type: ref
+
+      ROS4HRI, Vulcanexus HRI, VulcanAI and LLM-driven robots.
+
+   .. grid-item-card:: Make your ROS 2 application FIWARE-ready
+      :link: tutorials_fiware_ready
+      :link-type: ref
+
+      Connect ROS 2 topics, services and actions to coraine, by hand or with the mapping tool.
 
 .. toctree::
+   :hidden:
    :titlesonly:
-   :maxdepth: 1
+   :maxdepth: 2
 
-   ros2_fiware_basic_app
-   ros2_fiware_services_app
-   ros2_fiware_actions_app
-   dds_ngsild_mapper
+   see_arise_working
+   build_hri_applications
+   fiware_ready

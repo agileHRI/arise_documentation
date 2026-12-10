@@ -7,7 +7,7 @@ Release Notes
 ---------------------
 
 - Framework overview, Module catalogue, AgileHRI Community, Contribute and Reference sections.
-- Getting Started with entry paths for the middleware and for HRI; LLM-driven Robots and the five-minute demo.
+- Getting Started as a guide to the documentation; Tutorials grouped in three paths (middleware, HRI, FIWARE-ready); LLM-driven Robots and the five-minute demo.
 - New tutorial: generating the DDS mapping with the DDS NGSI-LD Mapper (contributed by Engineering).
 - EU funding notice, licence and edit links on every page; sitemap.
 - Link fixes and current names (DDS Enabler, SSH framework second version).
