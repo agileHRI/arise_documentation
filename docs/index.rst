@@ -24,6 +24,7 @@ Contents
    rst/tutorials/tutorials
    rst/how_to/how_to
    rst/agile_hri/agile_hri
+   rst/contribute/contribute
 
 
 

@@ -12,7 +12,7 @@ Use it to find a module that already provides the skill you need, before writing
 
 .. note::
 
-   Each repository states its own licence and maturity. To add or update a module, open a pull request to this documentation.
+   Each repository states its own licence and maturity. To add or update a module, see :ref:`arise_ready`.
 
 Base components
 ---------------

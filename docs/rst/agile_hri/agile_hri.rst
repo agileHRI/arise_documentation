@@ -19,7 +19,7 @@ Four building blocks
 
    .. grid-item-card:: Asset readiness: how is it handed over?
 
-      A module card and evidence: what the asset is, how to run it, how people use it, and who can reuse it.
+      A module card and evidence: what the asset is, how to run it, how people use it, and who can reuse it. See :ref:`arise_ready`.
 
    .. grid-item-card:: Impact stories: how is it told?
 
@@ -36,5 +36,5 @@ Join and contribute
 
 - Talk to the community on the `ARISE Discord <https://discord.com/invite/6fGPFKCEsg>`__.
 - Reuse a validated module from the :ref:`module_catalogue`.
-- Contribute your own module: open a pull request to this documentation.
+- Contribute your own module: follow :ref:`arise_ready` and open a pull request to this documentation.
 - Learn from the TEFs: the four ARISE TEFs (CARTIF, INTELLIMECH, PAL Robotics, POLIMI) show the framework in real industrial cells and hold expertise in applying it to industrial HRI challenges.
