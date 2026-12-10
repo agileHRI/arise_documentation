@@ -23,6 +23,7 @@ Contents
    rst/arise_framework/arise_framework
    rst/tutorials/tutorials
    rst/how_to/how_to
+   rst/agile_hri/agile_hri
 
 
 
