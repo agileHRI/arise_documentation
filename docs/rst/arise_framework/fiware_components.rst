@@ -25,6 +25,12 @@ In ARISE, the context broker is `coraine <https://github.com/SEAMWARE/coraine>`_
 coraine maps ROS 2 topics, services and actions to NGSI-LD entities through its DDS bridge, and keeps the history of every change (TRoE).
 See :ref:`coraine_how_to` to get started.
 
+.. admonition:: coraine and Orion-LD
+
+   Both are NGSI-LD context brokers, and coraine reads the same DDS configuration file as Orion-LD, so the same ROS 2 mapping works with either.
+   The original ARISE PoC and several TEF set-ups were built on **Orion-LD**. **coraine** is the broker of the ARISE Framework, with the DDS bridge,
+   history and database built in; Orion-LD remains fully compatible. To move an existing set-up, see :ref:`coraine_from_orion`.
+
 An entity represents something relevant in the system, for example:
 
 * a robot,
