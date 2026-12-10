@@ -1,8 +1,10 @@
+:orphan:
+
 .. _all_in_one_middleware:
 
 All-in-One Middleware
 =====================
 
-.. warning::
+.. note::
 
-   This section is a work in progress. Content will be added soon.
+   This page has moved. See :ref:`project` for an overview of the ARISE Framework, and :ref:`getting_started` to try it.

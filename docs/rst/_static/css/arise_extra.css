@@ -1,0 +1,25 @@
+/* EU funding footer */
+.arise-funding { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--color-background-border); font-size: .78rem; color: var(--color-foreground-secondary); }
+.arise-funding img { height: 38px; margin-bottom: .4rem; }
+.arise-funding p { text-align: left !important; margin: .2rem 0; }
+body[data-theme="dark"] .arise-funding .only-light { display: none; }
+body:not([data-theme="dark"]) .arise-funding .only-dark { display: none; }
+@media (prefers-color-scheme: dark) { body[data-theme="auto"] .arise-funding .only-light { display: none; } body[data-theme="auto"] .arise-funding .only-dark { display: inline; } }
+
+/* Framework at a glance diagram */
+.arise-stack { display: grid; gap: 6px; margin: 1rem 0 1.4rem; font-size: .85rem; }
+.arise-stack .row { display: grid; grid-template-columns: 9.5rem 1fr; gap: 6px; align-items: stretch; }
+.arise-stack .lbl { border-radius: 6px; color: #fff; font-weight: 700; padding: .5rem .6rem; display: flex; align-items: center; }
+.arise-stack .boxes { display: flex; gap: 6px; flex-wrap: wrap; }
+.arise-stack .bx { flex: 1 1 8rem; border-radius: 6px; padding: .45rem .6rem; background: #eef5f4; color: #252a31; border: 1px solid #d6e7e5; }
+.arise-stack .bx b { display: block; color: #006b6b; }
+.arise-stack .bx small { color: #5d6770; }
+.arise-stack .side { border-radius: 6px; background: #f1ecf6; border: 1px solid #ddd0ea; padding: .45rem .6rem; color: #252a31; }
+.arise-stack .side b { color: #502878; }
+.arise-stack .c-teal { background: #489e9a; } .arise-stack .c-dteal { background: #006b6b; }
+.arise-stack .c-purple { background: #502878; } .arise-stack .c-orange { background: #e28228; } .arise-stack .c-slate { background: #5d6770; }
+body[data-theme="dark"] .arise-stack .bx, body[data-theme="dark"] .arise-stack .side { background: #1f2a2a; color: #e6e6e6; border-color: #2e3d3d; }
+body[data-theme="dark"] .arise-stack .bx b { color: #7cc8c3; }
+
+/* long repository names in tables */
+table.docutils td a { overflow-wrap: anywhere; }

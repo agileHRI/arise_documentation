@@ -209,6 +209,8 @@ Choose where data is stored
 
 With ``--troe``, coraine serves the NGSI-LD temporal API (``/ngsi-ld/v1/temporal/...``) itself. No separate temporal service is needed.
 
+.. _coraine_from_orion:
+
 Coming from Orion-LD
 --------------------
 

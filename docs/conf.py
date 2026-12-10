@@ -26,6 +26,7 @@ extensions = [
     "sphinx.ext.todo",
     "sphinxcontrib.plantuml",
     'sphinxcontrib.mermaid',
+    "sphinx_sitemap",
 ]
 
 try:
@@ -62,7 +63,7 @@ master_doc = "index"
 
 # General information about the project.
 project = "ARISE Framework"
-copyright = "2025, ARISE"
+copyright = "2024–2026, ARISE consortium"
 author = "ARISE"
 
 # The version info for the project you're documenting, acts as replacement for
@@ -70,7 +71,7 @@ author = "ARISE"
 # built documents.
 #
 # The short X.Y version.
-version = "0.1.0"
+version = "0.2.0"
 # The full version, including alpha/beta/rc tags.
 release = version
 
@@ -166,16 +167,32 @@ html_theme_options = {
     "light_logo": "images/ARISE_logo.png",
     "dark_logo": "images/ARISE_logo_dark_theme.png",
     "sidebar_hide_name": True,
+    # "Edit this page" / "View source" icons
+    "source_repository": "https://github.com/agileHRI/arise_documentation/",
+    "source_branch": "main",
+    "source_directory": "docs/",
+}
+
+# Base URL of the published docs, used by sphinx-sitemap and canonical links
+html_baseurl = "https://arise-framework-documentation.readthedocs.io/en/latest/"
+sitemap_url_scheme = "{link}"
+
+# Grant agreement shown in the footer (rst/_templates/page.html)
+html_context = {
+    "arise_ga": "101135784",
 }
 
 html_use_smartypants = True
 
-html_css_files = ["rst/_static/css/arise_furo.css"]
+# The old entry "rst/_static/css/arise_furo.css" never resolved (paths are relative to
+# html_static_path), so that stylesheet was never loaded. It is not enabled here because
+# its global "button" rule would break Furo's own buttons.
+html_css_files = ["css/arise_extra.css"]
 
 # The name for this set of Sphinx documents.
 # "<project> v<release> documentation" by default.
 #
-html_title = "<i></i>"
+html_title = "ARISE Framework"
 
 # A shorter title for the navigation bar.  Default is the same as html_title.
 #
