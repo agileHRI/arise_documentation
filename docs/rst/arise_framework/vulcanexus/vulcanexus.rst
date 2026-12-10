@@ -86,7 +86,7 @@ Vulcanexus is central to the ARISE architecture and acts as the default middlewa
 
 - **NGSI-LD Context Broker**: Vulcanexus provides the underlying Fast DDS runtime used to bind ROS 2 topics to NGSI-LD entities. The ARISE context broker, :ref:`coraine <coraine_how_to>`, supports this integration natively through its DDS bridge, enabling OT/IT data flows.
 - **ROS4HRI Module Execution**: All open-source HRI components developed within ARISE are deployed over Vulcanexus, ensuring compatibility, observability, and extensibility.
-- **TEFs and FSTP Pilots**: Testing and experimentation facilities (TEFs) and third-party projects (FSTPs) rely on Vulcanexus as a consistent middleware base, guaranteeing that applications can be deployed and tested under uniform communication and runtime conditions.
+- **TEFs and open-call experiments**: Testing and experimentation facilities (TEFs) and the experiments funded through the ARISE open calls rely on Vulcanexus as a consistent middleware base, guaranteeing that applications can be deployed and tested under uniform communication and runtime conditions.
 
 Interoperability with FIWARE Ecosystem
 --------------------------------------
@@ -138,6 +138,7 @@ For more information, resources, and support regarding Vulcanexus, you can explo
 - Vulcanexus Docs: https://docs.vulcanexus.org/en/latest/
 - Fast DDS: https://github.com/eProsima/Fast-DDS
 - Docker Images: https://hub.docker.com/r/eprosima/vulcanexus
-- DDS Enabler: https://github.com/eProsima/FIWARE-DDS-Enabler
+- DDS Enabler: https://github.com/eProsima/DDS-Enabler
+- VulcanAI tutorials: https://docs.vulcanexus.org/en/latest/rst/tutorials/vulcanai/vulcanai_tutorials.html
 - coraine: https://github.com/SEAMWARE/coraine
 - ARISE Portal: https://arise-middleware.eu
