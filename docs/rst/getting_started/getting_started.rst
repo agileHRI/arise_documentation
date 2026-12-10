@@ -21,8 +21,6 @@ See the ARISE middleware working
 
       Publish a ROS 2 topic and read it as an NGSI-LD entity. Then continue with services and actions in the :doc:`tutorials <../tutorials/tutorials>`.
 
-**What you need:** a Linux machine with Docker and Docker Compose v2. The versions we test with are listed in :ref:`tested_versions`.
-
 Build HRI applications with ROS4HRI and Vulcanexus HRI
 ------------------------------------------------------
 
@@ -55,11 +53,16 @@ Start with ROS4HRI; use Vulcanexus HRI when there are many people or the network
 
       An end-to-end, hands-on ROS4HRI tutorial by PAL Robotics.
 
-Contents
---------
+Make your ROS 2 application FIWARE-ready with the ARISE mapping tool
+--------------------------------------------------------------------
 
-.. toctree::
-   :titlesonly:
-   :maxdepth: 1
+Expose the topics, services and actions of your robot as NGSI-LD entities without writing the mapping by hand.
 
-   ros2_fiware_basic_app
+.. grid:: 1 1 2 2
+   :gutter: 3
+
+   .. grid-item-card:: Generate the mapping with the DDS NGSI-LD Mapper
+      :link: dds_ngsild_mapper_tutorial
+      :link-type: ref
+
+      Build the DDS bridge mapping and the NGSI-LD ``@context`` from what your robot publishes, and align it with Smart Data Models. By Engineering.
