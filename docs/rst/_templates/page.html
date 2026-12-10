@@ -1,0 +1,16 @@
+{% extends "!page.html" %}
+{% block footer %}
+{{ super() }}
+<div class="arise-funding">
+  <img class="only-light" src="{{ pathto('_static/images/eu_cofunded.png', 1) }}" alt="Co-funded by the European Union">
+  <img class="only-dark" src="{{ pathto('_static/images/eu_cofunded_white.png', 1) }}" alt="Co-funded by the European Union">
+  <p>
+    ARISE has received funding from the European Union's Horizon Europe programme under grant agreement
+    No {{ arise_ga }}. Views and opinions expressed are those of the authors only and do not necessarily
+    reflect those of the European Union or the European Commission. Neither the European Union nor the
+    granting authority can be held responsible for them.
+  </p>
+  <p>Documentation version {{ release }} · Content licensed under
+    <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Code samples under Apache-2.0 unless stated otherwise.</p>
+</div>
+{% endblock footer %}

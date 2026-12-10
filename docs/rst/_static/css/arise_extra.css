@@ -1,0 +1,7 @@
+/* EU funding footer */
+.arise-funding { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--color-background-border); font-size: .78rem; color: var(--color-foreground-secondary); }
+.arise-funding img { height: 38px; margin-bottom: .4rem; }
+.arise-funding p { text-align: left !important; margin: .2rem 0; }
+body[data-theme="dark"] .arise-funding .only-light { display: none; }
+body:not([data-theme="dark"]) .arise-funding .only-dark { display: none; }
+@media (prefers-color-scheme: dark) { body[data-theme="auto"] .arise-funding .only-light { display: none; } body[data-theme="auto"] .arise-funding .only-dark { display: inline; } }
