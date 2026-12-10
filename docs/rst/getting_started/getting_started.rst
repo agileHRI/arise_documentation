@@ -15,12 +15,6 @@ See the ARISE middleware working
 
       Three ROS 2 turtles become NGSI-LD entities in coraine, with live dashboards in Grafana and alarms in c³.
 
-   .. grid-item-card:: Connect my ROS 2 robot
-      :link: ros2_fiware_basic_app
-      :link-type: ref
-
-      Publish a ROS 2 topic and read it as an NGSI-LD entity. Then continue with services and actions in the :doc:`tutorials <../tutorials/tutorials>`.
-
 Build HRI applications with ROS4HRI and Vulcanexus HRI
 ------------------------------------------------------
 
@@ -56,7 +50,7 @@ Start with ROS4HRI; use Vulcanexus HRI when there are many people or the network
 Make your ROS 2 application FIWARE-ready with the ARISE mapping tool
 --------------------------------------------------------------------
 
-Expose the topics, services and actions of your robot as NGSI-LD entities without writing the mapping by hand.
+Expose the topics, services and actions of your robot as NGSI-LD entities: generate the mapping with the tool, or write it by hand to see how it works.
 
 .. grid:: 1 1 2 2
    :gutter: 3
@@ -66,3 +60,9 @@ Expose the topics, services and actions of your robot as NGSI-LD entities withou
       :link-type: ref
 
       Build the DDS bridge mapping and the NGSI-LD ``@context`` from what your robot publishes, and align it with Smart Data Models. By Engineering.
+
+   .. grid-item-card:: Connect my ROS 2 robot
+      :link: ros2_fiware_basic_app
+      :link-type: ref
+
+      Publish a ROS 2 topic and read it as an NGSI-LD entity. Then continue with services and actions in the :doc:`tutorials <../tutorials/tutorials>`.
