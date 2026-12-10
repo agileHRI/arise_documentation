@@ -394,7 +394,7 @@ Start the broker and your ROS 2 nodes, then read the entity:
 
 .. code-block:: bash
 
-    curl -s "http://localhost:1026/ngsi-ld/v1/entities/urn:ngsi-ld:Robot:amr-01?local=true" | jq
+    curl -s "http://localhost:1026/ngsi-ld/v1/entities/urn:ngsi-ld:Robot:amr-01" | jq
 
 Each mapped topic appears as an attribute of the entity, with the last message published on it.
 

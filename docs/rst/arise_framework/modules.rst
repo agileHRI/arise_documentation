@@ -71,6 +71,11 @@ Base components
      - Engineering
      - AGPL-3.0
      - `iotagent-opcua <https://github.com/Engineering-Research-and-Development/iotagent-opcua>`__
+   * - DDS NGSI-LD Mapper
+     - Generates the DDS bridge mapping and the NGSI-LD ``@context`` from a discovery inventory (CLI, wizard, web UI, Smart Data Models)
+     - Engineering
+     - GPL-3.0
+     - `dds-ngsild-mapper <https://github.com/Engineering-Research-and-Development/dds-ngsild-mapper>`__ · :ref:`tutorial <dds_ngsild_mapper_tutorial>`
    * - ARISE PoC (original)
      - Orion-LD based demo platform with OPC UA and ROS 2
      - Engineering
