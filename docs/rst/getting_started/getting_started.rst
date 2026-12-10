@@ -21,7 +21,7 @@ See the ARISE middleware working
 
       Publish a ROS 2 topic and read it as an NGSI-LD entity. Then continue with services and actions in the :doc:`tutorials <../tutorials/tutorials>`.
 
-**What you need:** a Linux machine with Docker and Docker Compose v2.
+**What you need:** a Linux machine with Docker and Docker Compose v2. The versions we test with are listed in :ref:`tested_versions`.
 
 Build HRI applications with ROS4HRI and Vulcanexus HRI
 ------------------------------------------------------
