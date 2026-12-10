@@ -54,12 +54,3 @@ Start with ROS4HRI; use Vulcanexus HRI when there are many people or the network
       :link: https://ros4hri.github.io/tutorials/interactive-social-robots/zero-to-llm.html
 
       An end-to-end, hands-on ROS4HRI tutorial by PAL Robotics.
-
-Contents
---------
-
-.. toctree::
-   :titlesonly:
-   :maxdepth: 1
-
-   ros2_fiware_basic_app
