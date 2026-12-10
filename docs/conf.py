@@ -153,7 +153,7 @@ html_theme = "furo"
 # Add any paths that contain custom themes here, relative to this directory.
 html_theme_options = {
     "navigation_with_keys": True,
-    "top_of_page_buttons": [],
+    "top_of_page_buttons": ["edit"],
     "light_css_variables": {
         "color-brand-primary": "#489e9a",
         "color-brand-content": "#489e9a",
