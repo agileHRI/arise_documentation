@@ -3,6 +3,11 @@
 ARISE PoC Guide
 ===============
 
+.. note::
+
+   This is the original ARISE PoC, built on Orion-LD, MongoDB and Mintaka.
+   The same demo with coraine, the ARISE context broker, is in :ref:`arise_poc_coraine`.
+
 Overview
 --------
 
@@ -30,7 +35,7 @@ The actors involved in the scenario are:
 
 **ROS 2 and Fast DDS**
   This connector implements both an Application Programming Interface (API) and a communication protocol that deploys a Data-Centric Publisher-Subscriber (DCPS) model, with the purpose of establishing efficient and reliable information distribution among Real-Time Systems.
-  More information can be found in `Documentation <https://fast-dds.doc.eprosima.com/en/latest/>`__ and in `GitHub <https://github.com/FIWARE/context.Orion-LD/tree/develop/demo/ros2>`__
+  More information can be found in `Documentation <https://fast-dds.docs.eprosima.com/en/latest/>`__ and in `GitHub <https://github.com/eProsima/Fast-DDS>`__
 
 **Orion LD Context Broker**
   It is the entry point of each FIWARE platform that adopts the NGSI LD data model. It can be external, however, in order to ensure a self-contained and self-consistent testing environment, it is included in this PoC as part of the Docker Compose setup.
