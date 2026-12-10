@@ -26,7 +26,7 @@ See the ARISE middleware working
 Build HRI applications with ROS4HRI and Vulcanexus HRI
 ------------------------------------------------------
 
-Both share the ROS4HRI messages and API, so the same application code works with either.
+Vulcanexus HRI builds on the ROS4HRI messages and extends them with DDS keys, so ROS4HRI concepts and applications carry over.
 Start with ROS4HRI; use Vulcanexus HRI when there are many people or the network is constrained.
 
 .. grid:: 1 1 2 2
