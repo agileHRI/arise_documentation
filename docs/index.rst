@@ -9,12 +9,12 @@ It lets robots, people and IT systems work together on the shop floor, and it br
 It combines:
 
 - **Vulcanexus** and **Fast DDS** (eProsima): ROS 2 communication for robots and perception modules, with tools such as VulcanAI;
-- **ROS4HRI** and **Vulcanexus HRI** (PAL Robotics, eProsima): standard interfaces and modules to represent the people a robot interacts with;
+- **ROS4HRI** (PAL Robotics) and **Vulcanexus HRI** (eProsima): standard interfaces and modules to represent the people a robot interacts with;
 - **coraine** and the **DDS Enabler** (SEAMWARE, eProsima): an NGSI-LD context broker that makes robot data available to IT systems, digital twins and dashboards;
-- **OPC UA and FIWARE integration** (Engineering): connectors to industrial machines and enterprise systems;
+- **FIWARE components and NGSI-LD integration** (SEAMWARE, Engineering): connectors to industrial machines and enterprise systems;
 - the **ARISE SSH Framework** (Demos Helsinki): principles, compliance guidance and an ethical impact assessment for human-centric HRI.
 
-The framework is validated in four **Testing and Experimentation Facilities (TEFs)** and by the **26 experiments** funded through the ARISE open calls.
+The framework is validated in four **Testing and Experimentation Facilities (TEFs by CARTIF, PAL, Intellimech, Polimi)** and by the **26 experiments** funded through the ARISE open calls.
 
 .. grid:: 1 2 2 2
    :gutter: 3
