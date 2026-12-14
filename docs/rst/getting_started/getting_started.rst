@@ -46,12 +46,6 @@ Suggested paths
       #. :ref:`reviewer_demo`
       #. :ref:`module_catalogue`
 
-   .. grid-item-card:: I have a ROS 2 robot
-
-      #. :ref:`tutorials_fiware_ready`
-      #. :ref:`ros2_fiware_basic_app`
-      #. :ref:`coraine_how_to`
-
    .. grid-item-card:: I build human-aware applications
 
       #. :ref:`tutorials_build_hri`
@@ -63,3 +57,9 @@ Suggested paths
       #. :ref:`arise_ready`
       #. :ref:`module_catalogue`
       #. :ref:`agile_hri`
+
+   .. grid-item-card:: FIWARE readiness for ROS 2 robots
+
+      #. :ref:`ros2_fiware_basic_app`
+      #. :ref:`tutorials_fiware_ready`
+      #. :ref:`coraine_how_to`
